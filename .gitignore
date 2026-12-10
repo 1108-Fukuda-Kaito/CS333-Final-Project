@@ -1,0 +1,25 @@
+
+# Compiled programs
+game
+test_space
+test_player
+test_opponent
+test_trap
+test_treasure
+test_board
+integration_tests
+test_main
+
+# Object files
+*.o
+
+# Coverage files
+*.gcda
+*.gcno
+*.gcov
+
+# Temporary files
+core
+core.*
+main_test_input.txt
+main_test_output.txt
